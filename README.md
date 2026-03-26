@@ -53,6 +53,25 @@ Tekne alım sürecinin en kritik adımı olan **tekne survey** (ekspertiz) hizme
 
 ---
 
+## 🏆 Öne Çıkan İlan — Sea-Doo RXT-X 325
+
+> **Türkiye'nin En Güçlü Jet Ski'si — 2026 Model**
+
+[![Sea-Doo RXT-X 325](images/seadoo-rxtx325-hero.png)](sea-doo-rxt-x-325-satis.md)
+
+| Özellik | Değer |
+|---|---|
+| **Motor** | Rotax 1630 ACE™ Supercharged |
+| **Güç** | **325 HP** / 240 kW |
+| **Maksimum Hız** | **~80 Knot** (148 km/h) |
+| **Hızlanma** | 0-100 km/h: **3.4 Saniye** |
+| **Kapasite** | 3 Kişi |
+| **Türkiye Fiyatı** | **1.942.450 TL** (KDV Dahil) |
+
+**[→ Detaylı Bilgi ve Tüm Teknik Özellikler](sea-doo-rxt-x-325-satis.md)**
+
+---
+
 ## Neden MarinSayfa?
 
 MarinSayfa, Türkiye'de tekne alım-satım sürecini şeffaf, güvenli ve kolay hâle getirmek amacıyla kurulmuştur. Geleneksel tekne pazarında yaşanan bilgi asimetrisi, güvensizlik ve uzmanlık eksikliği sorunlarını teknoloji ile çözmek temel misyonudur.
